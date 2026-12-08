@@ -1,0 +1,142 @@
+.container {
+    width: 94%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.container h1 {
+    margin-bottom: 1rem;
+}
+
+.builder {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 1rem;
+    align-items: start;
+}
+
+.panel {
+    background: white;
+    color: #222;
+    border: 1px solid #d6d9dc;
+    border-radius: 10px;
+    padding: 1.25rem;
+}
+
+.panel h2 {
+    margin-bottom: 1rem;
+}
+
+.slots {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.slot {
+    display: block;
+    width: 100%;
+    padding: 0.85rem;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    background: #ccd3d9;
+    border: 1px solid #b4bdc4;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.slot[aria-pressed="true"] {
+    background: #c0cad1;
+    border-color: #2f3439;
+}
+
+.slot:hover {
+    background: #bfc8ce;
+}
+
+.slot span {
+    display: block;
+    margin-top: 0.3rem;
+}
+
+.slotEmpty {
+    color: #98a2ad;
+}
+
+.parts {
+    display: grid;
+    gap: 0.65rem;
+    padding: 0;
+    list-style: none;
+}
+
+.partRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem;
+    background: #f0eee8;
+    border: 1px solid #e0dccf;
+    border-radius: 6px;
+}
+
+.partRow:hover {
+    background: #ebe8df;
+    border-color: #d5d0c2;
+}
+
+.partRow p {
+    margin-top: 0.3rem;
+}
+
+.selectButton {
+    padding: 0.45rem 0.8rem;
+    font: inherit;
+    color: white;
+    background: #2f3439;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.selectButton:disabled {
+    background: #e8ecef;
+    color: #39434a;
+    cursor: default;
+}
+
+.selectButton:hover:not(:disabled) {
+    background: #454d55;
+}
+
+.fit {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.sources {
+    margin-top: 1rem;
+}
+
+.statusOk {
+    margin-top: 1rem;
+    color: #1a7f37;
+}
+
+.statusWarn {
+    margin-top: 1rem;
+    color: #b42318;
+    font-weight: 700;
+}
+
+.sources a {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .builder {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,103 @@
+{
+  "Frame": [
+    { "name": "Trek Fuel+ MX 9.9 X0 AXS Gen 2 (2026)", "diameter": 34.9 },
+    { "name": "Trek Roscoe 7 (2022)", "diameter": 31.6 },
+    { "name": "Trek Roscoe 8 (2022)", "diameter": 31.6 },
+    { "name": "Trek Roscoe 9 (2022)", "diameter": 31.6 },
+    { "name": "Surly Bridge Club (Black)", "diameter": 27.2 },
+    { "name": "Surly Krampus (1094 frameset)", "diameter": 30.9 },
+    { "name": "Surly Karate Monkey (2003)", "diameter": 27.2 },
+    { "name": "Surly 1x1 (2016)", "diameter": 27.2 }
+  ],
+  "Seatpost": [
+    { "name": "Fox Transfer NEO", "diameter": 34.9 },
+
+    { "name": "OneUp V3 Dropper", "diameter": 27.2 },
+    { "name": "OneUp V3 Dropper", "diameter": 30.9 },
+    { "name": "OneUp V3 Dropper", "diameter": 34.9 },
+
+    { "name": "Ritchey Comp 2-Bolt", "diameter": 26.8 },
+    { "name": "Ritchey Comp 2-Bolt", "diameter": 27.0 },
+    { "name": "Ritchey Comp 2-Bolt", "diameter": 27.2 },
+    { "name": "Ritchey Comp 2-Bolt", "diameter": 30.9 },
+    { "name": "Ritchey Comp 2-Bolt", "diameter": 31.4 },
+    { "name": "Ritchey Comp 2-Bolt", "diameter": 31.6 },
+
+    { "name": "Ritchey Comp Carbon 2-Bolt", "diameter": 27.2 },
+    { "name": "Ritchey Comp Carbon 2-Bolt", "diameter": 31.6 },
+
+    { "name": "Ritchey Classic 2-Bolt", "diameter": 27.2 },
+    { "name": "Ritchey Classic 2-Bolt", "diameter": 30.9 },
+    { "name": "Ritchey Classic 2-Bolt", "diameter": 31.6 },
+
+    { "name": "Ritchey WCS 1-Bolt", "diameter": 27.2 },
+    { "name": "Ritchey WCS 1-Bolt", "diameter": 30.9 },
+    { "name": "Ritchey WCS 1-Bolt", "diameter": 31.6 },
+
+    { "name": "Ritchey WCS Carbon 1-Bolt", "diameter": 27.2 },
+    { "name": "Ritchey WCS Carbon 1-Bolt", "diameter": 31.6 },
+
+    { "name": "Ritchey WCS Link", "diameter": 27.2 },
+    { "name": "Ritchey WCS Link", "diameter": 30.9 },
+    { "name": "Ritchey WCS Link", "diameter": 31.6 },
+
+    { "name": "Ritchey WCS 1-Bolt Zero Offset", "diameter": 27.2 },
+    { "name": "Ritchey WCS 1-Bolt Zero Offset", "diameter": 30.9 },
+    { "name": "Ritchey WCS 1-Bolt Zero Offset", "diameter": 31.6 },
+
+    { "name": "Ritchey Comp Zero Offset", "diameter": 27.2 },
+    { "name": "Ritchey Comp Zero Offset", "diameter": 30.9 }
+  ],
+  "Fork": [
+    { "name": "Fox Factory 36", "spec": "Suspension fork · 160 mm travel" },
+    { "name": "Surly Cocktail Fork", "spec": "Rigid steel fork · 45 mm offset" }
+  ],
+  "Handlebar": [
+    { "name": "Race Face ERA", "spec": "Carbon · 800 mm wide · 40 mm rise" },
+    { "name": "Salsa Bend", "spec": "Bridge Club build · 700 or 740 mm wide depending on frame size" }
+  ],
+  "Stem": [
+    { "name": "Race Face Turbine R", "spec": "35 mm bar clamp · 40 mm long" },
+    { "name": "Promax", "spec": "31.8 mm bar clamp" }
+  ],
+  "Grips": [
+    { "name": "Trek Line Elite", "spec": "Lock-on grips" },
+    { "name": "Velo Black", "spec": "Bridge Club stock grips" }
+  ],
+  "Saddle": [
+    { "name": "Verse Short Pro", "spec": "145 mm wide · carbon rails" },
+    { "name": "WTB Volt", "spec": "Bridge Club stock saddle" }
+  ],
+  "Front Tire": [
+    { "name": "Maxxis Assegai", "spec": "29 × 2.5 in · EXO+ · tubeless ready" },
+    { "name": "WTB Trail Boss", "spec": "27.5 × 2.4 in · tubeless ready" }
+  ],
+  "Rear Tire": [
+    { "name": "Maxxis Assegai", "spec": "29 × 2.5 in · EXO+ · tubeless ready" },
+    { "name": "WTB Trail Boss", "spec": "27.5 × 2.4 in · tubeless ready" }
+  ],
+  "Crankset": [
+    { "name": "SRAM X0 Eagle", "spec": "160 mm crank arms" },
+    { "name": "Shimano Deore FC-M5100", "spec": "Bridge Club build · 32-tooth chainring" }
+  ],
+  "Cassette": [
+    { "name": "SRAM Eagle XS-1295", "spec": "12-speed · 10–52 teeth" },
+    { "name": "Shimano Deore 11-speed", "spec": "11-speed · 11–51 teeth" }
+  ],
+  "Chain": [
+    { "name": "SRAM X0 Eagle T-Type", "spec": "12-speed" },
+    { "name": "KMC X11", "spec": "11-speed" }
+  ],
+  "Rear Derailleur": [
+    { "name": "SRAM X0 Eagle AXS T-Type", "spec": "Eagle Transmission" },
+    { "name": "Shimano Deore RD-M5100", "spec": "Shadow Plus" }
+  ],
+  "Shifter": [
+    { "name": "SRAM AXS Pod", "spec": "Wireless controller" },
+    { "name": "Shimano Deore SL-M5100-R", "spec": "Right shifter" }
+  ],
+  "Brake Rotor": [
+    { "name": "SRAM HS2", "spec": "200 mm · 6-bolt" },
+    { "name": "Tektro 160 mm", "spec": "160 mm · 6-bolt" }
+  ]
+}
